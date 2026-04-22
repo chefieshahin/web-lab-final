@@ -1,0 +1,5 @@
+com/ecommerce/model/Product.class
+com/ecommerce/servlet/ProductServlet.class
+com/ecommerce/dao/ProductDAO.class
+com/ecommerce/servlet/AuthServlet.class
+com/ecommerce/util/DBConnection.class
